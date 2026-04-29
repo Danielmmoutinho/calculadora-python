@@ -1,6 +1,3 @@
-Vi o código da calculadora — tá bem feito. Validação de entrada, tratamento de divisão por zero, loop de continuar. Código limpo pra quem tá no Starter.
-Aqui está o README pronto pra copiar:
-
 markdown# 🧮 Calculadora em Python
 
 Calculadora interativa desenvolvida em Python com interface via terminal.
